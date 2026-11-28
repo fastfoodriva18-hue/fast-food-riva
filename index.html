@@ -1,381 +1,111 @@
 <!DOCTYPE html>
 <html lang="bg">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RIVA Fast Food – Дюнер, който си заслужава чакането</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-cream: #F5EFE4;
-            --card-white: #FAF7F2;
-            --dark-bg: #181818;
-            --dark-card: #242528;
-            --red-accent: #D94832;
-            --yellow-accent: #ECA82E;
-            --green-accent: #3F8B36;
-            --text-dark: #1A1A1A;
-            --text-muted: #5C5852;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--bg-cream);
-            color: var(--text-dark);
-            font-family: 'Inter', sans-serif;
-            line-height: 1.5;
-            overflow-x: hidden;
-        }
-
-        h1, h2, h3, .brand-title, .stat-num {
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        /* Header */
-        header {
-            max-width: 1140px;
-            margin: 0 auto;
-            padding: 1.5rem 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo-wrap {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            text-decoration: none;
-            color: var(--text-dark);
-        }
-
-        .logo-text {
-            display: flex;
-            flex-direction: column;
-            line-height: 1;
-        }
-
-        .logo-text strong {
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 900;
-            font-size: 1.4rem;
-            letter-spacing: -0.5px;
-        }
-
-        .logo-text span {
-            font-size: 0.7rem;
-            font-weight: 600;
-            color: var(--text-muted);
-        }
-
-        nav {
-            display: flex;
-            gap: 2rem;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 600;
-            font-size: 0.95rem;
-            transition: color 0.2s;
-        }
-
-        nav a:hover {
-            color: var(--red-accent);
-        }
-
-        .btn-call-top {
-            background-color: var(--dark-bg);
-            color: #fff;
-            padding: 0.7rem 1.4rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.9rem;
-            transition: transform 0.2s;
-        }
-
-        .btn-call-top:hover {
-            transform: scale(1.04);
-        }
-
-        /* Hero Section */
-        .hero {
-            max-width: 1140px;
-            margin: 1rem auto 3rem;
-            padding: 1rem 5% 3rem;
-            display: grid;
-            grid-template-columns: 1.15fr 0.85fr;
-            align-items: center;
-            gap: 2rem;
-        }
-
-        .badge-green {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background-color: var(--green-accent);
-            color: #fff;
-            padding: 0.35rem 0.9rem;
-            border-radius: 50px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            margin-bottom: 1.2rem;
-        }
-
-        .hero h1 {
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            font-weight: 900;
-            line-height: 1.05;
-            letter-spacing: -1.5px;
-            margin-bottom: 1.2rem;
-        }
-
-        .hero h1 span {
-            color: var(--red-accent);
-        }
-
-        .hero p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            max-width: 480px;
-            margin-bottom: 2rem;
-        }
-
-        .hero-btns {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .btn-primary {
-            background-color: var(--red-accent);
-            color: #fff;
-            padding: 0.9rem 1.8rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.95rem;
-            transition: opacity 0.2s;
-        }
-
-        .btn-outline {
-            border: 1.5px solid var(--text-dark);
-            color: var(--text-dark);
-            padding: 0.9rem 1.8rem;
-            border-radius: 50px;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 0.95rem;
-        }
-
-        .hero-visual {
-            position: relative;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .hero-blob {
-            width: 320px;
-            height: 360px;
-            background-color: #DCE5D1;
-            border-radius: 48% 52% 45% 55% / 55% 42% 58% 45%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            position: relative;
-        }
-
-        .since-badge {
-            position: absolute;
-            bottom: 25px;
-            right: 15px;
-            background-color: var(--dark-bg);
-            color: #fff;
-            width: 82px;
-            height: 82px;
-            border-radius: 50%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            font-size: 0.65rem;
-            font-weight: 700;
-            line-height: 1.1;
-            transform: rotate(-10deg);
-        }
-
-        .since-badge strong {
-            font-size: 1.1rem;
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        /* Ticker & Stats Bar */
-        .ticker-wrap {
-            background-color: var(--red-accent);
-            color: #fff;
-            padding: 0.75rem 0;
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 800;
-            font-size: 0.9rem;
-            letter-spacing: 0.5px;
-            text-align: center;
-            transform: rotate(-1.2deg);
-            margin: 0 -10px;
-            overflow: hidden;
-            white-space: nowrap;
-        }
-
-        .stats-bar {
-            background-color: var(--dark-bg);
-            color: #fff;
-            padding: 3rem 5% 2.5rem;
-            margin-top: -12px;
-        }
-
-        .stats-inner {
-            max-width: 1140px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-        }
-
-        .stat-num {
-            color: var(--yellow-accent);
-            font-size: 2rem;
-            font-weight: 900;
-            margin-bottom: 0.2rem;
-        }
-
-        .stat-label {
-            color: #B5B5B5;
-            font-size: 0.85rem;
-        }
-
-        /* Section Common */
-        section {
-            max-width: 1140px;
-            margin: 0 auto;
-            padding: 4.5rem 5%;
-        }
-
-        .eyebrow {
-            color: var(--red-accent);
-            font-weight: 800;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            margin-bottom: 0.5rem;
-            display: block;
-        }
-
-        .section-title {
-            font-size: clamp(2rem, 4vw, 2.8rem);
-            font-weight: 900;
-            letter-spacing: -1px;
-            margin-bottom: 0.8rem;
-            line-height: 1.1;
-        }
-
-        .section-sub {
-            color: var(--text-muted);
-            max-width: 550px;
-            margin-bottom: 2.5rem;
-        }
-
-        /* Menu Section */
-        .featured-box {
-            background-color: var(--dark-bg);
-            border-radius: 24px;
-            padding: 1.8rem;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 1.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .featured-card {
-            background-color: var(--dark-card);
-            color: #fff;
-            padding: 1.8rem;
-            border-radius: 18px;
-        }
-
-        .featured-card h3 {
-            font-size: 1.4rem;
-            font-weight: 800;
-            margin-bottom: 0.6rem;
-        }
-
-        .featured-card p {
-            color: #B8B8B8;
-            font-size: 0.9rem;
-            margin-bottom: 1.2rem;
-        }
-
-        .tag-yellow {
-            display: inline-block;
-            background-color: var(--yellow-accent);
-            color: var(--text-dark);
-            padding: 0.3rem 0.8rem;
-            border-radius: 50px;
-            font-size: 0.75rem;
-            font-weight: 700;
-        }
-
-        .tag-red {
-            display: inline-block;
-            background-color: var(--red-accent);
-            color: #fff;
-            padding: 0.3rem 0.8rem;
-            border-radius: 50px;
-            font-size: 0.75rem;
-            font-weight: 700;
-        }
-
-        .menu-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-            gap: 1.2rem;
-        }
-
-        .menu-item {
-            background-color: var(--card-white);
-            border: 1px solid #E8E0D2;
-            border-radius: 18px;
-            padding: 1.5rem;
-            display: flex;
-            align-items: flex-start;
-            gap: 1.1rem;
-        }
-
-        .menu-item.full-width {
-            grid-column: 1 / -1;
-        }
-
-        .letter-badge {
-            width: 46px;
-            height: 46px;
-            border-radius: 12px;
-            color: #fff;
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 800;
-            font-size: 1.2rem;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIVA Fast Food – Дюнер, който си заслужава чакането</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root{--bg:#F5EFE4;--card:#FAF7F2;--dark:#181818;--dcard:#242528;--red:#D94832;--yellow:#ECA82E;--green:#3F8B36;--text:#1A1A1A;--muted:#5C5852}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;line-height:1.5;overflow-x:hidden}
+h1,h2,h3,.num{font-family:'Montserrat',sans-serif}
+header{max-width:1100px;margin:0 auto;padding:1.2rem 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text)}
+.logo strong{font-size:1.3rem;font-weight:900;display:block;line-height:1}
+.logo span{font-size:.7rem;color:var(--muted)}
+nav{display:flex;gap:1.5rem}
+nav a{text-decoration:none;color:var(--text);font-weight:600;font-size:.9rem}
+.btn-top{background:var(--dark);color:#fff;padding:.6rem 1.2rem;border-radius:50px;text-decoration:none;font-weight:600;font-size:.85rem}
+.hero{max-width:1100px;margin:0 auto;padding:1.5rem 5% 3rem;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:2rem}
+.badge{display:inline-block;background:var(--green);color:#fff;padding:.3rem .8rem;border-radius:50px;font-size:.78rem;font-weight:600;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:900;line-height:1.05;margin-bottom:1rem}
+.hero h1 span{color:var(--red)}
+.hero p{color:var(--muted);margin-bottom:1.8rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn-r{background:var(--red);color:#fff;padding:.85rem 1.6rem;border-radius:50px;text-decoration:none;font-weight:700;font-size:.9rem}
+.btn-o{border:1.5px solid var(--text);color:var(--text);padding:.85rem 1.6rem;border-radius:50px;text-decoration:none;font-weight:700;font-size:.9rem}
+.blob{width:280px;height:310px;background:#DCE5D1;border-radius:48% 52% 45% 55%;display:flex;justify-content:center;align-items:center;position:relative;margin:0 auto}
+.since{position:absolute;bottom:15px;right:10px;background:var(--dark);color:#fff;width:76px;height:76px;border-radius:50%;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:.6rem;font-weight:700;transform:rotate(-10deg)}
+.since strong{font-size:1rem}
+.ticker{background:var(--red);color:#fff;padding:.6rem 0;font-family:'Montserrat',sans-serif;font-weight:800;font-size:.85rem;text-align:center;transform:rotate(-1deg);margin:0 -10px;white-space:nowrap;overflow:hidden}
+.stats{background:var(--dark);color:#fff;padding:2.5rem 5%;margin-top:-10px}
+.stats-in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.num{color:var(--yellow);font-size:1.8rem;font-weight:900}
+.lbl{color:#B5B5B5;font-size:.8rem}
+section{max-width:1100px;margin:0 auto;padding:3.5rem 5%}
+.eye{color:var(--red);font-weight:800;font-size:.75rem;text-transform:uppercase;display:block;margin-bottom:.4rem}
+.title{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:900;line-height:1.1;margin-bottom:.6rem}
+.sub{color:var(--muted);margin-bottom:2rem}
+.fbox{background:var(--dark);border-radius:20px;padding:1.4rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-bottom:1.2rem}
+.fcard{background:var(--dcard);color:#fff;padding:1.4rem;border-radius:16px}
+.fcard p{color:#B8B8B8;font-size:.88rem;margin:.5rem 0 1rem}
+.ty{background:var(--yellow);color:var(--text);padding:.25rem .7rem;border-radius:50px;font-size:.72rem;font-weight:700}
+.tr{background:var(--red);color:#fff;padding:.25rem .7rem;border-radius:50px;font-size:.72rem;font-weight:700}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.mitem{background:var(--card);border:1px solid #E8E0D2;border-radius:16px;padding:1.2rem;display:flex;gap:1rem}
+.full{grid-column:1/-1}
+.lbadge{width:42px;height:42px;border-radius:10px;color:#fff;font-family:'Montserrat',sans-serif;font-weight:800;display:flex;justify-content:center;align-items:center;flex-shrink:0}
+.by{background:var(--yellow)}.br{background:var(--red)}.bd{background:var(--dark)}.bg{background:var(--green)}
+.mitem p{color:var(--muted);font-size:.85rem;margin:.25rem 0 .5rem}
+.price{font-size:.82rem;font-weight:600;color:var(--muted)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem;margin:2rem 0 3rem}
+.vbox{border-top:3px solid var(--text);padding-top:.8rem}
+.vbox p{color:var(--muted);font-size:.88rem;margin-top:.3rem}
+.ccard{background:var(--yellow);border-radius:20px;padding:2rem;max-width:600px}
+.crow{display:flex;justify-content:space-between;padding:.75rem 0;border-bottom:1px solid rgba(0,0,0,.15);font-size:.9rem}
+.bcall{display:inline-block;background:var(--dark);color:#fff;padding:.85rem 1.6rem;border-radius:50px;text-decoration:none;font-weight:700;margin-top:1.5rem}
+footer{background:var(--dark);color:#fff;padding:1.8rem 5%}
+.fin{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+@media(max-width:768px){nav{display:none}.hero{grid-template-columns:1fr}.stats-in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<a href="#" class="logo">
+<svg width="38" height="42" viewBox="0 0 60 66" fill="none"><path d="M12 24C10 16 17 10 24 12C27 7 36 7 39 13C46 11 52 18 49 25L32 61L12 24Z" fill="#3F8B36" stroke="#1A1A1A" stroke-width="3"/><circle cx="38" cy="24" r="9" fill="#D94832" stroke="#1A1A1A" stroke-width="2.5"/><circle cx="22" cy="25" r="7" fill="#ECA82E" stroke="#1A1A1A" stroke-width="2.5"/><path d="M13 27L32 61L48 27C37 33 24 33 13 27Z" fill="#ECA82E" stroke="#1A1A1A" stroke-width="3"/></svg>
+<div><strong>RIVA</strong><span>Fast Food • since 2018</span></div>
+</a>
+<nav><a href="#menu">Меню</a><a href="#about">За нас</a><a href="#contacts">Контакти</a></nav>
+<a href="tel:+359000000000" class="btn-top">Обади се</a>
+</header>
+<div class="hero">
+<div>
+<div class="badge">● Приготвено на място</div>
+<h1>Дюнер, който си <span>заслужава</span> чакането.</h1>
+<p>Пилешки и телешки дюнери, сандвичи, джобове, тостове, принцеси и свежи салати – приготвени на място, с качествени продукти. От 2018 г.</p>
+<div class="btns"><a href="#menu" class="btn-r">Виж менюто →</a><a href="#contacts" class="btn-o">Как да стигнеш</a></div>
+</div>
+<div class="blob">
+<svg width="180" height="210" viewBox="0 0 120 140" fill="none"><path d="M22 48C17 31 32 18 47 22C53 12 72 12 78 25C93 21 106 36 100 50L64 128L22 48Z" fill="#3F8B36" stroke="#1A1A1A" stroke-width="4.5"/><ellipse cx="78" cy="48" rx="18" ry="22" transform="rotate(15 78 48)" fill="#D94832" stroke="#1A1A1A" stroke-width="4"/><circle cx="48" cy="44" r="13" fill="#ECA82E" stroke="#1A1A1A" stroke-width="4"/><circle cx="34" cy="56" r="14" fill="#3F8B36" stroke="#1A1A1A" stroke-width="4"/><path d="M24 55L64 128L98 55C75 68 47 68 24 55Z" fill="#ECA82E" stroke="#1A1A1A" stroke-width="4.5"/></svg>
+<div class="since">ОТ<strong>2018</strong>С ЛЮБОВ</div>
+</div>
+</div>
+<div class="ticker">ДЮНЕРИ ✦ САНДВИЧИ ✦ ДЖОБОВЕ ✦ ТОСТОВЕ ✦ ПРИНЦЕСИ ✦ САЛАТИ ✦ ДЮНЕРИ ✦ САНДВИЧИ ✦ ДЖОБОВЕ ✦ ТОСТОВЕ ✦ ПРИНЦЕСИ ✦ САЛАТИ</div>
+<div class="stats"><div class="stats-in"><div><div class="num">2018</div><div class="lbl">година на основаване</div></div><div><div class="num">6</div><div class="lbl">категории в менюто</div></div><div><div class="num">100%</div><div class="lbl">приготвено на място</div></div></div></div>
+<section id="menu">
+<span class="eye">МЕНЮ</span>
+<h2 class="title">Избери си любимото.</h2>
+<p class="sub">Ясно, бързо и удобно за телефон – клиентът вижда всичко с един поглед и звъни директно.</p>
+<div class="fbox">
+<div class="fcard"><h3>Пилешки дюнер</h3><p>Сочно пилешко месо, свежи зеленчуци, домашен сос, в топла питка.</p><span class="ty">★ Най-поръчван</span></div>
+<div class="fcard"><h3>Телешки дюнер</h3><p>Крехко телешко, печено на шиш, с хрупкави зеленчуци и любим сос.</p><span class="tr">Класика</span></div>
+</div>
+<div class="mgrid">
+<div class="mitem"><div class="lbadge by">С</div><div><h4>Сандвичи</h4><p>Пресни, щедро напълнени – за бърз обяд в движение.</p><div class="price">цена: __,__ €</div></div></div>
+<div class="mitem"><div class="lbadge br">Д</div><div><h4>Джобове</h4><p>Хрупкава питка-джоб, пълна с месо и зеленчуци.</p><div class="price">цена: __,__ €</div></div></div>
+<div class="mitem"><div class="lbadge bd">Т</div><div><h4>Тостове</h4><p>Златисти и топли – с кашкавал, шунка и още.</p><div class="price">цена: __,__ €</div></div></div>
+<div class="mitem"><div class="lbadge by">П</div><div><h4>Принцеси</h4><p>Любимата българска класика, запечена точно както трябва.</p><div class="price">цена: __,__ €</div></div></div>
+<div class="mitem full"><div class="lbadge bg">С</div><div><h4>Свежи салати</h4><p>Лека алтернатива – хрупкави зеленчуци, приготвени всеки ден. Перфектни самостоятелно или като добавка към дюнер.</p><div class="price">цена: __,__ €</div></div></div>
+</div>
+</section>
+<section id="about">
+<span class="eye">ЗА НАС</span>
+<h2 class="title">Вкусна храна<br>за всеки вкус.</h2>
+<p class="sub">От 2018 г. Riva приготвя бърза храна, която не е „просто бърза“. Всичко се прави на място, пред теб, от продукти, които бихме сложили и на собствената си маса.</p>
+<div class="vgrid">
+<div class="vbox"><h3>Прясно</h3><p>Зеленчуците се режат всеки ден, месото се пече на място.</p></div>
+<div class="vbox"><h3>Бързо</h3><p>Поръчката е готова за минути – идеално за обедна почивка.</p></div>
+<div class="vbox"><h3>Честно</h3><p>Щедри порции и добри цени, без компромис с качеството.</p></div>
+</div>
+<div class="ccard" id="contacts">
