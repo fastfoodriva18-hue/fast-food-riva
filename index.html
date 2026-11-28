@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Food Riva – Вкусна храна за всеки вкус!</title>
+    <style>
+        :root {
+            --primary: #e63946;
+            --secondary: #ffb703;
+            --dark: #1d1d1d;
+            --light: #f8f9fa;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--dark);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--secondary);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://unsplash.com') center/cover;
+            color: white;
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+        .btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.8rem 1.8rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        section {
+            padding: 4rem 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            font-size: 2rem;
+            color: var(--primary);
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .menu-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--secondary);
+        }
+        .menu-card h3 {
+            margin-bottom: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+        }
+        .price {
+            color: var(--primary);
+            font-weight: bold;
+        }
+        .info-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.08);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 2rem;
+        }
+        @media (max-width: 600px) {
+            nav { display: none; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Fast Food Riva</div>
+        <nav>
+            <a href="#menu">Меню</a>
+            <a href="#location">Локация</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Fast Food Riva – вкусна храна за всеки вкус!</h1>
+        <p>Предлагаме дюнери (пилешки и телешки), сандвичи, джобове, тостове, принцеси и свежи салати – всичко приготвено с качествени продукти на място.</p>
+        <a href="#menu" class="btn">Разгледай менюто</a>
+    </div>
+
+    <section id="menu">
+        <h2>Нашето Меню</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Дюнер (Пилешки / Телешки) <span class="price">0.00 лв.</span></h3>
+                <p>Прясно месо, хрупкави картофки, свежи зеленчуци и домашен сос.</p>
+            </div>
+            <div class="menu-card">
+                <h3>Сандвичи <span class="price">0.00 лв.</span></h3>
+                <p>Разнообразие от топли и студени сандвичи с подбрани колбаси и сирена.</p>
+            </div>
+            <div class="menu-card">
+                <h3>Джобове <span class="price">0.00 лв.</span></h3>
+                <p>Топла питка, пълна с месо, зеленчуци и сос по избор.</p>
+            </div>
+            <div class="menu-card">
+                <h3>Тостове <span class="price">0.00 лв.</span></h3>
+                <p>Запечени до златисто със свежи продукти.</p>
+            </div>
+            <div class="menu-card">
+                <h3>Принцеси <span class="price">0.00 лв.</span></h3>
+                <p>Класически принцеси с кайма, кашкавал или яйце и сирене.</p>
+            </div>
+            <div class="menu-card">
+                <h3>Свежи салати <span class="price">0.00 лв.</span></h3>
+                <p>Винаги пресни сезонни зеленчуци, приготвени на момента.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>Локация и Контакти</h2>
+        <div class="info-box" id="contacts">
+            <div>
+                <h3>📍 Адрес</h3>
+                <p>[Въведи точния адрес на заведението тук]</p>
+                <p><strong>Работно време:</strong> Пон - Нед: 09:00 - 22:00</p>
+            </div>
+            <div>
+                <h3>📞 Телефон за поръчки</h3>
+                <p><a href="tel:+359000000000" style="color: var(--primary); font-weight: bold; text-decoration: none;">+359 888 000 000</a></p>
+                <br>
+                <h3>📱 Социални медии</h3>
+                <p><a href="#" target="_blank">Facebook страница</a> | <a href="#" target="_blank">Instagram</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Fast Food Riva. Всички права запазени.</p>
+    </footer>
+
+</body>
+</html>
