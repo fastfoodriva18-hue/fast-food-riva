@@ -4,353 +4,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f5f0e7">
 <title>FAST FOOD RIVA | Провадия</title>
-<meta name="description" content="Fast Food RIVA – пилешки и телешки дюнери, сандвичи, тостове, картофки и КрепБол в Провадия.">
+<meta name="description" content="FAST FOOD RIVA – дюнери, бургери, сандвичи и вкусни предложения в Провадия.">
 
 <style>
-:root {
-  --cream: #f5f0e7;
-  --red: #d94332;
-  --dark: #171715;
-  --gray: #77736d;
-  --white: #fff;
-}
-* { box-sizing:border-box; margin:0; padding:0; }
-html { scroll-behavior:smooth; }
-body {
-  font-family: Arial, Helvetica, sans-serif;
-  background:var(--cream);
-  color:var(--dark);
-}
-a { text-decoration:none; color:inherit; }
-img { display:block; max-width:100%; }
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap');
 
-header {
-  height:82px;
-  padding:0 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  background:var(--cream);
-  position:sticky;
-  top:0;
-  z-index:20;
-  border-bottom:1px solid #e6dfd4;
+:root{
+ --cream:#f6f0e6;
+ --red:#e74432;
+ --dark:#171715;
+ --muted:#77736d;
+ --white:#fffdf9;
 }
-.logo {
-  font-size:27px;
-  font-weight:950;
-  letter-spacing:-1px;
-}
-.logo span { color:var(--red); }
-nav { display:flex; gap:30px; align-items:center; }
-nav a {
-  font-size:13px;
-  font-weight:bold;
-  text-transform:uppercase;
-}
-nav a:hover { color:var(--red); }
-.nav-button {
-  background:var(--red);
-  color:white;
-  padding:12px 20px;
-  border-radius:30px;
-}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--dark);font-family:'DM Sans',sans-serif}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1160px,90%);margin:auto}
 
-.hero {
-  min-height:590px;
-  padding:65px 8%;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:40px;
-  overflow:hidden;
-}
-.kicker {
-  color:var(--red);
-  font-size:13px;
-  font-weight:900;
-  letter-spacing:3px;
-  text-transform:uppercase;
-}
-.hero h1 {
-  font-size:clamp(48px,7vw,86px);
-  line-height:.98;
-  letter-spacing:-4px;
-  margin:22px 0;
-  font-weight:950;
-}
-.hero h1 span { color:var(--red); }
-.hero p {
-  color:var(--gray);
-  font-size:18px;
-  line-height:1.7;
-  max-width:460px;
-  margin-bottom:30px;
-}
-.button {
-  display:inline-block;
-  background:var(--red);
-  color:white;
-  padding:16px 27px;
-  border-radius:30px;
-  font-size:13px;
-  font-weight:900;
-  transition:.2s;
-}
-.button:hover { background:#b93225; transform:translateY(-2px); }
-.hero-image {
-  position:relative;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-}
-.hero-image img {
-  width:100%;
-  height:450px;
-  object-fit:cover;
-  border-radius:48% 48% 18px 18px;
-}
-.hero-sticker {
-  position:absolute;
-  bottom:25px;
-  left:-25px;
-  background:var(--red);
-  color:white;
-  padding:18px 22px;
-  border-radius:50%;
-  font-size:14px;
-  font-weight:900;
-  transform:rotate(-10deg);
-}
+header{padding:22px 0;border-bottom:1px solid #e6ddd0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:'Outfit',sans-serif;font-weight:900;font-size:30px;letter-spacing:-2px}
+.logo span{color:var(--red)}
+.navlinks{display:flex;gap:27px;font-size:12px;font-weight:800}
+.navlinks a:hover{color:var(--red)}
+.nav-btn{background:var(--red);color:white;padding:13px 19px;border-radius:4px;font-weight:800;font-size:12px}
 
-.ticker {
-  background:var(--red);
-  color:white;
-  padding:17px 0;
-  overflow:hidden;
-  white-space:nowrap;
-  font-size:15px;
-  font-weight:900;
-  letter-spacing:2px;
-}
-.ticker-inner {
-  display:inline-block;
-  animation:move 25s linear infinite;
-}
-@keyframes move {
-  from { transform:translateX(0); }
-  to { transform:translateX(-50%); }
-}
+.hero{padding:80px 0 85px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+.eyebrow{color:var(--red);font-size:12px;font-weight:900;letter-spacing:2px;margin-bottom:22px}
+h1{font-family:'Outfit',sans-serif;font-size:clamp(58px,8vw,100px);line-height:.91;letter-spacing:-5px;font-weight:900}
+h1 span{color:var(--red)}
+.hero-text{color:var(--muted);font-size:16px;line-height:1.8;max-width:460px;margin:26px 0 29px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 22px;border-radius:4px;background:var(--red);color:white;font-size:13px;font-weight:900}
+.btn-outline{background:transparent;color:var(--dark);border:1px solid #bdb4a8}
+.hero-art{min-height:370px;position:relative;display:flex;align-items:center;justify-content:center}
+.food-circle{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;position:relative;transform:rotate(-8deg)}
+.food-circle:before{content:"";position:absolute;inset:17px;border:2px dashed #ffffff80;border-radius:50%}
+.food-symbol{font-size:145px;transform:rotate(8deg);filter:drop-shadow(0 18px 10px #741d1640)}
+.sticker{position:absolute;background:var(--dark);color:white;padding:17px 19px;border-radius:50%;font-weight:900;text-align:center;transform:rotate(10deg)}
+.sticker.one{top:12%;right:2%;font-size:16px}
+.sticker.two{bottom:8%;left:0;background:#f4bd55;color:var(--dark);font-size:13px;transform:rotate(-9deg)}
 
-.section { padding:85px 8%; }
-.section-heading {
-  text-align:center;
-  margin-bottom:45px;
-}
-.section-heading small {
-  color:var(--red);
-  font-weight:900;
-  letter-spacing:3px;
-}
-.section-heading h2 {
-  font-size:clamp(32px,5vw,48px);
-  margin:12px 0;
-  letter-spacing:-1.5px;
-}
-.section-heading p { color:var(--gray); }
+.ticker{background:var(--red);color:white;overflow:hidden;padding:16px 0;white-space:nowrap}
+.ticker-inner{display:flex;width:max-content;gap:35px;font-family:'Outfit',sans-serif;font-size:17px;font-weight:900;letter-spacing:2px;animation:move 27s linear infinite}
+@keyframes move{to{transform:translateX(-50%)}}
 
-.featured {
-  background:var(--dark);
-  color:white;
-}
-.featured .section-heading p { color:#aaa; }
-.featured-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:25px;
-}
-.feature-card {
-  background:#242421;
-  border-radius:15px;
-  overflow:hidden;
-  border:1px solid #343430;
-}
-.feature-card img {
-  width:100%;
-  height:330px;
-  object-fit:cover;
-}
-.feature-info {
-  padding:25px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-}
-.feature-info h3 { font-size:23px; }
-.feature-info p { color:#aaa; font-size:13px; margin-top:7px; }
-.price {
-  color:#f0a18e;
-  font-size:23px;
-  font-weight:900;
-  white-space:nowrap;
-}
+.section{padding:82px 0}
+.section-dark{background:var(--dark);color:white}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:36px}
+.kicker{color:var(--red);font-size:11px;font-weight:900;letter-spacing:2px;margin-bottom:12px}
+h2{font-family:'Outfit',sans-serif;font-size:clamp(38px,5vw,58px);letter-spacing:-2px;line-height:1.02}
+.section-head p{max-width:350px;color:#a8a39b;line-height:1.7;font-size:14px}
 
-.menu-section { background:var(--cream); }
-.menu-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
-}
-.menu-card {
-  background:white;
-  border-radius:12px;
-  padding:27px;
-  box-shadow:0 5px 25px rgba(0,0,0,.045);
-}
-.menu-card h3 {
-  font-size:23px;
-  margin-bottom:18px;
-  padding-bottom:13px;
-  border-bottom:2px solid var(--red);
-}
-.menu-row {
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  padding:11px 0;
-  border-bottom:1px solid #eeeae4;
-  font-size:15px;
-}
-.menu-row:last-child { border-bottom:0; }
-.menu-row strong { white-space:nowrap; }
-.menu-note {
-  font-size:13px;
-  color:var(--gray);
-  margin-top:12px;
-}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{background:#242421;border:1px solid #383833;padding:27px;border-radius:8px;min-height:255px;display:flex;flex-direction:column;justify-content:space-between}
+.feature-icon{font-size:48px;margin-bottom:22px}
+.feature h3{font-family:'Outfit',sans-serif;font-size:25px;margin-bottom:9px}
+.feature p{color:#aaa69e;font-size:13px;line-height:1.6}
+.feature-price{color:#f4bd55;font-size:24px;font-weight:900;margin-top:18px}
 
-.specials {
-  background:#eadfd0;
-}
-.special-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-}
-.special-card {
-  background:var(--cream);
-  border-radius:15px;
-  overflow:hidden;
-}
-.special-card img {
-  height:300px;
-  width:100%;
-  object-fit:cover;
-}
-.special-info { padding:25px; }
-.special-info h3 { font-size:25px; }
-.special-info p {
-  color:var(--gray);
-  margin:10px 0;
-  line-height:1.6;
-}
-.special-price {
-  color:var(--red);
-  font-size:30px;
-  font-weight:950;
-}
+.menu-section{background:#eee5d8}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:19px}
+.menu-card{background:var(--white);border-radius:8px;padding:26px;border:1px solid #e5dbce}
+.menu-card h3{font-family:'Outfit',sans-serif;font-size:24px;margin-bottom:17px}
+.menu-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #eee8df;font-size:13px}
+.menu-row:last-child{border:0}
+.menu-row strong{white-space:nowrap;color:var(--red)}
+.menu-note{color:var(--muted);font-size:12px;margin-top:13px;line-height:1.6}
 
-.about {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:50px;
-}
-.about h2 {
-  font-size:42px;
-  line-height:1.1;
-  margin:15px 0;
-}
-.about p {
-  color:var(--gray);
-  line-height:1.8;
-  margin-bottom:15px;
-}
-.about-mark {
-  background:var(--red);
-  color:white;
-  border-radius:15px;
-  min-height:300px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  font-size:55px;
-  font-weight:950;
-  letter-spacing:-3px;
-}
-.about-mark span { color:#ffd8c9; }
+.special{background:var(--red);color:white;padding:62px 0}
+.special-content{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.special h2{max-width:600px}
+.special p{margin-top:13px;line-height:1.7;opacity:.92}
+.special-price{font-family:'Outfit',sans-serif;font-size:65px;font-weight:900;white-space:nowrap}
+.special-label{display:inline-block;background:var(--dark);color:white;padding:8px 13px;font-size:11px;font-weight:900;letter-spacing:1px;margin-bottom:17px;border-radius:3px}
 
-.contact {
-  background:var(--dark);
-  color:white;
-  text-align:center;
-}
-.contact h2 { font-size:40px; margin:15px 0; }
-.contact p { color:#aaa; margin-bottom:25px; }
-.contact-details {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:15px;
-  margin:30px 0;
-}
-.contact-item {
-  padding:18px 25px;
-  background:#252522;
-  border-radius:10px;
-}
-.contact-item small {
-  display:block;
-  color:#e58a79;
-  font-weight:bold;
-  margin-bottom:7px;
-}
-.contact-item strong { font-size:16px; }
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-box{background:#f0dfc8;border-radius:9px;padding:35px}
+.about-box .big{font-family:'Outfit',sans-serif;font-size:75px;font-weight:900;color:var(--red);line-height:1}
+.about-box p{margin-top:12px;color:#655f56;line-height:1.7}
+.about-text{color:var(--muted);line-height:1.9;margin-top:19px}
 
-footer {
-  padding:25px;
-  background:#111;
-  color:#999;
-  text-align:center;
-  font-size:13px;
-}
-footer span { color:#ed7865; }
+.contact{background:var(--dark);color:white;padding:75px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-info{display:grid;gap:18px;margin-top:27px}
+.contact-item{padding:15px 0;border-bottom:1px solid #3c3b36}
+.contact-item small{display:block;color:#aaa69e;font-size:11px;letter-spacing:1px;margin-bottom:7px}
+.contact-item strong{font-size:17px}
+.contact-panel{background:#262622;border-radius:8px;padding:29px}
+.contact-panel h3{font-family:'Outfit',sans-serif;font-size:27px}
+.contact-panel p{color:#aaa69e;line-height:1.8;margin:14px 0 23px}
+footer{background:#10100f;color:#aaa69e;padding:22px 0;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.footer-inner strong{color:white}
 
-@media(max-width:750px) {
-  header { height:auto; padding:17px 5%; flex-wrap:wrap; gap:15px; }
-  nav { width:100%; gap:15px; justify-content:space-between; }
-  nav a { font-size:11px; }
-  .nav-button { padding:9px 12px; }
-  .hero {
-    grid-template-columns:1fr;
-    padding:55px 6%;
-    gap:30px;
-  }
-  .hero h1 { letter-spacing:-2px; }
-  .hero-image img { height:340px; }
-  .hero-sticker { left:0; }
-  .section { padding:60px 5%; }
-  .featured-grid,.menu-grid,.special-grid,.about {
-    grid-template-columns:1fr;
-  }
-  .feature-card img { height:260px; }
-  .special-card img { height:250px; }
-  .about-mark { min-height:220px; }
-  .contact h2 { font-size:32px; }
+@media(max-width:760px){
+ .navlinks{display:none}
+ .hero{grid-template-columns:1fr;padding:58px 0 50px;gap:10px}
+ .hero-art{min-height:300px}
+ .food-circle{width:255px}
+ .food-symbol{font-size:115px}
+ .sticker.one{right:4%}
+ .feature-grid{grid-template-columns:1fr}
+ .section-head{display:block}
+ .section-head p{margin-top:14px}
+ .menu-grid{grid-template-columns:1fr}
+ .special-content{display:block}
+ .special-price{font-size:54px;margin-top:23px}
+ .about-grid,.contact-grid{grid-template-columns:1fr;gap:27px}
+ .section{padding:62px 0}
+ h1{letter-spacing:-3px}
 }
 </style>
 </head>
@@ -358,233 +123,227 @@ footer span { color:#ed7865; }
 <body>
 
 <header>
-  <a class="logo" href="#">FAST FOOD <span>RIVA.</span></a>
-  <nav>
-    <a href="#menu">Меню</a>
-    <a href="#specials">Предложения</a>
-    <a href="#about">За нас</a>
-    <a href="#contact" class="nav-button">Контакти</a>
+ <div class="wrap nav">
+  <a class="logo" href="#">RIVA<span>.</span></a>
+  <nav class="navlinks">
+   <a href="#menu">МЕНЮ</a>
+   <a href="#offers">ПРЕДЛОЖЕНИЯ</a>
+   <a href="#about">ЗА НАС</a>
+   <a href="#contact">КОНТАКТИ</a>
   </nav>
+  <a class="nav-btn" href="tel:0895755526">ОБАДИ СЕ</a>
+ </div>
 </header>
 
-<section class="hero">
-  <div>
-    <div class="kicker">FAST FOOD RIVA · PROVADIA</div>
-    <h1>ДОБРИЯТ<br>ВКУС Е <span>ТУК.</span></h1>
-    <p>
-      Любимият ти дюнер, вкусни сандвичи и неустоими
-      предложения. Приготвени с внимание и поднесени
-      с настроение.
-    </p>
-    <a class="button" href="#menu">РАЗГЛЕДАЙ МЕНЮТО ↓</a>
+<main>
+
+<section class="wrap hero">
+ <div>
+  <div class="eyebrow">FAST FOOD RIVA · ПРОВАДИЯ</div>
+  <h1>ВКУСЪТ<br>Е <span>ТУК.</span></h1>
+  <p class="hero-text">Когато си гладен за нещо истински вкусно. Дюнери, сандвичи, бургери и още любими предложения, приготвени с внимание.</p>
+  <div class="hero-actions">
+   <a class="btn" href="#menu">РАЗГЛЕДАЙ МЕНЮТО ↗</a>
+   <a class="btn btn-outline" href="tel:0895755526">0895 755 526</a>
   </div>
-  <div class="hero-image">
-    <img src="chicken.jpg" alt="Пилешки дюнер RIVA">
-    <div class="hero-sticker">ВКУСНО<br>Е ПРИ НАС!</div>
+ </div>
+ <div class="hero-art">
+  <div class="food-circle">
+  <div class="food-symbol">
+    <span>RIVA</span>
+    <small>STREET FOOD</small>
+    <i>EST. 2018</i>
   </div>
+</div>
+  <div class="sticker one">FRESH<br>& TASTY</div>
+  <div class="sticker two">НАПРАВЕНО<br>С ВКУС!</div>
+ </div>
 </section>
 
 <div class="ticker">
-  <div class="ticker-inner">
-    ДЮНЕР • САНДВИЧИ • ТОСТОВЕ • КРЕПБОЛ • RIVA • ДЮНЕР • САНДВИЧИ • ТОСТОВЕ • КРЕПБОЛ • RIVA •
-  </div>
+ <div class="ticker-inner">
+  <span>RIVA · ВКУСЪТ Е ТУК · ДЮНЕРИ · БУРГЕРИ · САНДВИЧИ · ПРОВАДИЯ · </span>
+  <span>RIVA · ВКУСЪТ Е ТУК · ДЮНЕРИ · БУРГЕРИ · САНДВИЧИ · ПРОВАДИЯ · </span>
+ </div>
 </div>
 
-<section class="section featured">
-  <div class="section-heading">
-    <small>ИЗБЕРИ СВОЯ ЛЮБИМ ВКУС</small>
-    <h2>ДЮНЕРЪТ НА RIVA</h2>
-    <p>Пилешки и телешки – два вкуса, едно любимо място.</p>
+<section class="section section-dark">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">ИЗБЕРИ СВОЯ ВКУС</div><h2>Любимите<br>на RIVA.</h2></div>
+   <p>От класическия дюнер до нещо специално – открий своето следващо любимо хапване.</p>
   </div>
-
-  <div class="featured-grid">
-    <article class="feature-card">
-      <img src="chicken.jpg" alt="Пилешки дюнер на шиш">
-      <div class="feature-info">
-        <div>
-          <h3>Пилешки дюнер</h3>
-          <p>Приготвен на вертикален шиш</p>
-        </div>
-        <span class="price">от 3 €</span>
-      </div>
-    </article>
-
-    <article class="feature-card">
-      <img src="beef.jpg" alt="Телешки дюнер">
-      <div class="feature-info">
-        <div>
-          <h3>Телешки дюнер</h3>
-          <p>Наситен вкус и добре изпечено месо</p>
-        </div>
-        <span class="price">от 4 €</span>
-      </div>
-    </article>
+  <div class="feature-grid">
+   <article class="feature">
+    <div><div class="feature-icon">🌯</div><h3>Дюнери</h3><p>Пилешки и телешки дюнери в три размера.</p></div>
+    <div class="feature-price">от 3,00 €</div>
+   </article>
+   <article class="feature">
+    <div><div class="feature-icon">🍔</div><h3>Бургер меню</h3><p>Бургер с пилешко дюнер месо, пържени картофи и напитка.</p></div>
+    <div class="feature-price">5,00 €</div>
+   </article>
+   <article class="feature">
+    <div><div class="feature-icon">🥞</div><h3>CrepeBol</h3><p>Палачинкова купа с Oreo, Kinder или Biscoff.</p></div>
+    <div class="feature-price">3,00 €</div>
+   </article>
   </div>
+ </div>
 </section>
 
 <section class="section menu-section" id="menu">
-  <div class="section-heading">
-    <small>ВКУС ЗА ВСЕКИ</small>
-    <h2>МЕНЮТО НА RIVA</h2>
-    <p>Избери любимото си предложение.</p>
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">НАШЕТО МЕНЮ</div><h2>Избери.<br>Наслади се.</h2></div>
+   <p>Вкусни предложения за всеки момент от деня.</p>
   </div>
 
   <div class="menu-grid">
 
-    <article class="menu-card">
-      <h3>Дюнери</h3>
-      <div class="menu-row"><span>Пилешки малък</span><strong>3,00 €</strong></div>
-      <div class="menu-row"><span>Пилешки среден</span><strong>4,00 €</strong></div>
-      <div class="menu-row"><span>Пилешки голям</span><strong>5,00 €</strong></div>
-      <div class="menu-row"><span>Телешки малък</span><strong>4,00 €</strong></div>
-      <div class="menu-row"><span>Телешки среден</span><strong>5,00 €</strong></div>
-      <div class="menu-row"><span>Телешки голям</span><strong>6,00 €</strong></div>
-    </article>
+   <div class="menu-card">
+    <h3>🌯 Дюнери</h3>
+    <div class="menu-row"><span>Пилешки малък</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>Пилешки среден</span><strong>4,00 €</strong></div>
+    <div class="menu-row"><span>Пилешки голям</span><strong>5,00 €</strong></div>
+    <div class="menu-row"><span>Телешки малък</span><strong>4,00 €</strong></div>
+    <div class="menu-row"><span>Телешки среден</span><strong>5,00 €</strong></div>
+    <div class="menu-row"><span>Телешки голям</span><strong>6,00 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Боксове и Капселон</h3>
-      <div class="menu-row"><span>Пилешки бокс малък</span><strong>3,50 €</strong></div>
-      <div class="menu-row"><span>Пилешки бокс среден</span><strong>4,50 €</strong></div>
-      <div class="menu-row"><span>Пилешки бокс голям</span><strong>6,00 €</strong></div>
-      <div class="menu-row"><span>Телешки бокс малък</span><strong>4,50 €</strong></div>
-      <div class="menu-row"><span>Телешки бокс среден</span><strong>5,50 €</strong></div>
-      <div class="menu-row"><span>Телешки бокс голям</span><strong>7,00 €</strong></div>
-      <div class="menu-row"><span>Капселон пилешки</span><strong>7,00 €</strong></div>
-      <div class="menu-row"><span>Капселон телешки</span><strong>8,00 €</strong></div>
-    </article>
+   <div class="menu-card">
+    <h3>🥙 Боксове и Kapsalon</h3>
+    <div class="menu-row"><span>Пилешки бокс малък</span><strong>3,50 €</strong></div>
+    <div class="menu-row"><span>Пилешки бокс среден</span><strong>4,50 €</strong></div>
+    <div class="menu-row"><span>Пилешки бокс голям</span><strong>6,00 €</strong></div>
+    <div class="menu-row"><span>Телешки бокс малък</span><strong>4,50 €</strong></div>
+    <div class="menu-row"><span>Телешки бокс среден</span><strong>5,50 €</strong></div>
+    <div class="menu-row"><span>Телешки бокс голям</span><strong>7,00 €</strong></div>
+    <div class="menu-row"><span>Пилешки Kapsalon</span><strong>7,00 €</strong></div>
+    <div class="menu-row"><span>Телешки Kapsalon</span><strong>8,00 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Сандвичи и грил тост</h3>
-      <div class="menu-row"><span>Шунка и кашкавал</span><strong>2,50 €</strong></div>
-      <div class="menu-row"><span>Пилешко и кашкавал</span><strong>2,50 €</strong></div>
-      <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>2,50 €</strong></div>
-      <div class="menu-row"><span>Чоризо и кашкавал</span><strong>2,50 €</strong></div>
-      <div class="menu-row"><span>Дюнер месо</span><strong>3,50 €</strong></div>
-      <p class="menu-note">Посочените цени са за сандвичи и грил тост.</p>
-    </article>
+   <div class="menu-card">
+    <h3>🥪 Сандвичи и грил тост</h3>
+    <div class="menu-row"><span>Шунка и кашкавал</span><strong>2,50 €</strong></div>
+    <div class="menu-row"><span>Пилешко и кашкавал</span><strong>2,50 €</strong></div>
+    <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>2,50 €</strong></div>
+    <div class="menu-row"><span>Чоризо и кашкавал</span><strong>2,50 €</strong></div>
+    <div class="menu-row"><span>С дюнер месо</span><strong>3,50 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Тостове</h3>
-      <div class="menu-row"><span>Шунка и кашкавал</span><strong>3,50 €</strong></div>
-      <div class="menu-row"><span>Пилешко и кашкавал</span><strong>3,50 €</strong></div>
-      <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>3,50 €</strong></div>
-      <div class="menu-row"><span>Чоризо и кашкавал</span><strong>3,50 €</strong></div>
-      <div class="menu-row"><span>Дюнер месо</span><strong>4,50 €</strong></div>
-    </article>
+   <div class="menu-card">
+    <h3>🍞 Тостове</h3>
+    <div class="menu-row"><span>Шунка и кашкавал</span><strong>3,50 €</strong></div>
+    <div class="menu-row"><span>Пилешко и кашкавал</span><strong>3,50 €</strong></div>
+    <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>3,50 €</strong></div>
+    <div class="menu-row"><span>Чоризо и кашкавал</span><strong>3,50 €</strong></div>
+    <div class="menu-row"><span>С дюнер месо</span><strong>4,50 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Джобове</h3>
-      <div class="menu-row"><span>Шунка и кашкавал</span><strong>3,00 €</strong></div>
-      <div class="menu-row"><span>Пилешко и кашкавал</span><strong>3,00 €</strong></div>
-      <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>3,00 €</strong></div>
-      <div class="menu-row"><span>Чоризо и кашкавал</span><strong>3,00 €</strong></div>
-      <div class="menu-row"><span>Дюнер месо</span><strong>4,00 €</strong></div>
-    </article>
+   <div class="menu-card">
+    <h3>🥙 Питки</h3>
+    <div class="menu-row"><span>Шунка и кашкавал</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>Пилешко и кашкавал</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>Чоризо и кашкавал</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>С дюнер месо</span><strong>4,00 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Принцеси</h3>
-      <div class="menu-row"><span>Кайма</span><strong>1,50 €</strong></div>
-      <div class="menu-row"><span>Кашкавал</span><strong>1,50 €</strong></div>
-      <div class="menu-row"><span>Кайма и кашкавал</span><strong>2,00 €</strong></div>
-      <div class="menu-row"><span>Шунка и кашкавал</span><strong>2,00 €</strong></div>
-      <div class="menu-row"><span>Пилешко и кашкавал</span><strong>2,00 €</strong></div>
-      <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>2,00 €</strong></div>
-    </article>
+   <div class="menu-card">
+    <h3>🍕 Принцеси</h3>
+    <div class="menu-row"><span>Кайма</span><strong>1,50 €</strong></div>
+    <div class="menu-row"><span>Кашкавал</span><strong>1,50 €</strong></div>
+    <div class="menu-row"><span>Кайма и кашкавал</span><strong>2,00 €</strong></div>
+    <div class="menu-row"><span>Шунка и кашкавал</span><strong>2,00 €</strong></div>
+    <div class="menu-row"><span>Пилешко и кашкавал</span><strong>2,00 €</strong></div>
+    <div class="menu-row"><span>Топено сирене и кашкавал</span><strong>2,00 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Други предложения</h3>
-      <div class="menu-row"><span>Салата Цезар</span><strong>3,50 €</strong></div>
-      <div class="menu-row"><span>Хот-дог</span><strong>2,00 €</strong></div>
-      <div class="menu-row"><span>Картофки</span><strong>2,00 €</strong></div>
-      <div class="menu-row"><span>Лахмаджун</span><strong>3,50 €</strong></div>
-    </article>
+   <div class="menu-card">
+    <h3>🍟 Други предложения</h3>
+    <div class="menu-row"><span>Салата Цезар</span><strong>3,50 €</strong></div>
+    <div class="menu-row"><span>Хот дог</span><strong>2,00 €</strong></div>
+    <div class="menu-row"><span>Пържени картофи</span><strong>2,00 €</strong></div>
+    <div class="menu-row"><span>Лахмаджун</span><strong>3,50 €</strong></div>
+   </div>
 
-    <article class="menu-card">
-      <h3>Добавки</h3>
-      <div class="menu-row"><span>Топено сирене</span><strong>0,50 €</strong></div>
-      <div class="menu-row"><span>Кашкавал</span><strong>0,50 €</strong></div>
-      <div class="menu-row"><span>Колбас</span><strong>0,50 €</strong></div>
-      <div class="menu-row"><span>Дюнер месо</span><strong>1,50 €</strong></div>
-      <p class="menu-note">Първите два соса са безплатни!</p>
-    </article>
+   <div class="menu-card">
+    <h3>🥞 Сладки предложения</h3>
+    <div class="menu-row"><span>CrepeBol Oreo</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>CrepeBol Kinder</span><strong>3,00 €</strong></div>
+    <div class="menu-row"><span>CrepeBol Biscoff</span><strong>3,00 €</strong></div>
+    <div class="menu-note">Палачинкова купа с вкусен крем и любими добавки.</div>
+   </div>
 
   </div>
+  <p class="menu-note">Добавки: кашкавал, сирене или колбас – 0,50 €; дюнер месо – 1,50 €. Първите два соса са безплатни.</p>
+ </div>
 </section>
 
-<section class="section specials" id="specials">
-  <div class="section-heading">
-    <small>СПЕЦИАЛНО ЗА ТЕБ</small>
-    <h2>ПРЕДЛОЖЕНИЯТА НА RIVA</h2>
-    <p>Опитай нещо специално.</p>
-  </div>
-
-  <div class="special-grid">
-    <article class="special-card">
-      <img src="burger.jpg" alt="Бургер с пилешки дюнер, картофки и напитка">
-      <div class="special-info">
-        <h3>Бургер меню</h3>
-        <p>Бургер с пилешко дюнер месо, картофки и напитка по избор.</p>
-        <div class="special-price">5,00 €</div>
-      </div>
-    </article>
-
-    <article class="special-card">
-      <img src="crepebol.jpg" alt="КрепБол">
-      <div class="special-info">
-        <h3>КрепБол</h3>
-        <p>Вкусни палачинки с избор от Oreo, Kinder или Biscoff.</p>
-        <div class="special-price">3,00 €</div>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section class="section about" id="about">
+<section class="special" id="offers">
+ <div class="wrap special-content">
   <div>
-    <div class="kicker">ЗА НАС</div>
-    <h2>FAST FOOD RIVA.<br>ВКУСЪТ НА ПРОВАДИЯ.</h2>
-    <p>
-      Вече години посрещаме своите клиенти с любими
-      предложения, вкусна храна и добро настроение.
-    </p>
-    <p>
-      Заповядай при нас и открий своя любим вкус!
-    </p>
-    <a class="button" href="#contact">НАМЕРИ НИ</a>
+   <div class="special-label">СПЕЦИАЛНО ПРЕДЛОЖЕНИЕ</div>
+   <h2>Бургер с пилешко дюнер месо.</h2>
+   <p>С пържени картофи и напитка по избор – Pepsi Zero или айрян Sayana.</p>
   </div>
-  <div class="about-mark">RIVA<span>.</span></div>
+  <div class="special-price">5,00 €</div>
+ </div>
 </section>
 
-<section class="section contact" id="contact">
-  <div class="kicker">ОЧАКВАМЕ ТЕ</div>
-  <h2>ЗАПОВЯДАЙ В RIVA!</h2>
-  <p>Посети ни в Провадия,ул. Цар Освободител 17.</p>
-
-  <div class="contact-details">
-    <div class="contact-item">
-      <small>ТЕЛЕФОН</small>
-      <strong>0895 755 526</strong>
-    </div>
-    <div class="contact-item">
-      <small>ИМЕЙЛ</small>
-      <strong>fastfoodriva18@gmail.com</strong>
-    </div>
-    <div class="contact-item">
-      <small>АДРЕС</small>
-      <strong>Провадия, България</strong>
-    </div>
+<section class="section" id="about">
+ <div class="wrap about-grid">
+  <div>
+   <div class="kicker">ЗА FAST FOOD RIVA</div>
+   <h2>Добрата храна<br>събира хората.</h2>
+   <p class="about-text">FAST FOOD RIVA е мястото за вкусна храна, бързо обслужване и любими предложения. Очакваме те в центъра на Провадия!</p>
   </div>
-
-  <a class="button" href="tel:0895755526">ОБАДИ СЕ</a>
-  <br><br>
-  <a class="button" target="_blank" rel="noopener"
-     href="https://www.google.com/maps/search/?api=1&query=Fast+Food+RIVA+Provadia">
-     ОТВОРИ КАРТАТА
-  </a>
+  <div class="about-box">
+   <div class="big">RIVA.</div>
+   <p>Твоето място за дюнери, бургери, сандвичи и още вкусни изкушения.</p>
+  </div>
+ </div>
 </section>
+
+<section class="contact" id="contact">
+ <div class="wrap contact-grid">
+  <div>
+   <div class="kicker">НАМЕРИ НИ</div>
+   <h2>Заповядай<br>при нас.</h2>
+   <div class="contact-info">
+    <div class="contact-item">
+     <small>ТЕЛЕФОН</small>
+     <strong><a href="tel:0895755526">0895 755 526</a></strong>
+    </div>
+    <div class="contact-item">
+     <small>ИМЕЙЛ</small>
+     <strong><a href="mailto:fastfoodriva18@gmail.com">fastfoodriva18@gmail.com</a></strong>
+    </div>
+    <div class="contact-item">
+     <small>АДРЕС</small>
+     <strong>Център, Провадия, България</strong>
+    </div>
+   </div>
+  </div>
+  <div class="contact-panel">
+   <h3>FAST FOOD RIVA</h3>
+   <p>Ела на място, избери любимия си вкус и се наслади на храната. Ще се радваме да те видим!</p>
+   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Fast+Food+RIVA+Provadia+Bulgaria">
+НАМЕРИ НИ НА КАРТАТА ↗
+</a>
+<a class="btn btn-outline" href="tel:0895755526">
+ОБАДИ СЕ
+</a>
+  </div>
+ </div>
+</section>
+
+</main>
 
 <footer>
-  © 2026 FAST FOOD RIVA · ПРОВАДИЯ
+ <div class="wrap footer-inner">
+  <strong>FAST FOOD RIVA.</strong>
+  <span>© 2026 FAST FOOD RIVA · ПРОВАДИЯ</span>
+ </div>
 </footer>
 
 </body>
