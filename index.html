@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="bg">
 <head>
@@ -40,9 +39,59 @@ h1 span{color:var(--red)}
 .btn{display:inline-block;padding:16px 22px;border-radius:4px;background:var(--red);color:white;font-size:13px;font-weight:900}
 .btn-outline{background:transparent;color:var(--dark);border:1px solid #bdb4a8}
 .hero-art{min-height:370px;position:relative;display:flex;align-items:center;justify-content:center}
-.food-circle{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;position:relative;transform:rotate(-8deg)}
-.food-circle:before{content:"";position:absolute;inset:17px;border:2px dashed #ffffff80;border-radius:50%}
-.food-symbol{font-size:145px;transform:rotate(8deg);filter:drop-shadow(0 18px 10px #741d1640)}
+
+.food-circle{
+ width:min(330px,75vw);
+ aspect-ratio:1;
+ border-radius:50%;
+ background:var(--red);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ position:relative;
+ transform:rotate(-8deg);
+}
+.food-circle:before{
+ content:"";
+ position:absolute;
+ inset:17px;
+ border:2px dashed #ffffff80;
+ border-radius:50%;
+}
+.food-symbol{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ gap:9px;
+ width:100%;
+ height:100%;
+ font-size:initial;
+ transform:rotate(8deg);
+ text-align:center;
+ color:var(--dark);
+ position:relative;
+ z-index:1;
+}
+.food-symbol span{
+ font-family:'Outfit',sans-serif;
+ font-size:clamp(48px,8vw,68px);
+ font-weight:900;
+ letter-spacing:-4px;
+ line-height:1;
+}
+.food-symbol small{
+ font-size:12px;
+ font-weight:900;
+ letter-spacing:3px;
+}
+.food-symbol i{
+ font-size:11px;
+ font-style:normal;
+ font-weight:800;
+ letter-spacing:2px;
+}
+
 .sticker{position:absolute;background:var(--dark);color:white;padding:17px 19px;border-radius:50%;font-weight:900;text-align:center;transform:rotate(10deg)}
 .sticker.one{top:12%;right:2%;font-size:16px}
 .sticker.two{bottom:8%;left:0;background:#f4bd55;color:var(--dark);font-size:13px;transform:rotate(-9deg)}
@@ -96,6 +145,9 @@ h2{font-family:'Outfit',sans-serif;font-size:clamp(38px,5vw,58px);letter-spacing
 .contact-panel{background:#262622;border-radius:8px;padding:29px}
 .contact-panel h3{font-family:'Outfit',sans-serif;font-size:27px}
 .contact-panel p{color:#aaa69e;line-height:1.8;margin:14px 0 23px}
+.contact-panel .btn{margin:0 0 10px 0}
+.contact-panel .btn-outline{color:white;border-color:#777;background:transparent}
+
 footer{background:#10100f;color:#aaa69e;padding:22px 0;font-size:12px}
 .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .footer-inner strong{color:white}
@@ -105,7 +157,9 @@ footer{background:#10100f;color:#aaa69e;padding:22px 0;font-size:12px}
  .hero{grid-template-columns:1fr;padding:58px 0 50px;gap:10px}
  .hero-art{min-height:300px}
  .food-circle{width:255px}
- .food-symbol{font-size:115px}
+ .food-symbol span{font-size:55px}
+ .food-symbol small{font-size:11px}
+ .food-symbol i{font-size:10px}
  .sticker.one{right:4%}
  .feature-grid{grid-template-columns:1fr}
  .section-head{display:block}
@@ -147,14 +201,15 @@ footer{background:#10100f;color:#aaa69e;padding:22px 0;font-size:12px}
    <a class="btn btn-outline" href="tel:0895755526">0895 755 526</a>
   </div>
  </div>
+
  <div class="hero-art">
   <div class="food-circle">
-  <div class="food-symbol">
+   <div class="food-symbol">
     <span>RIVA</span>
     <small>STREET FOOD</small>
     <i>EST. 2018</i>
+   </div>
   </div>
-</div>
   <div class="sticker one">FRESH<br>& TASTY</div>
   <div class="sticker two">НАПРАВЕНО<br>С ВКУС!</div>
  </div>
@@ -324,15 +379,12 @@ footer{background:#10100f;color:#aaa69e;padding:22px 0;font-size:12px}
     </div>
    </div>
   </div>
+
   <div class="contact-panel">
    <h3>FAST FOOD RIVA</h3>
    <p>Ела на място, избери любимия си вкус и се наслади на храната. Ще се радваме да те видим!</p>
-   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Fast+Food+RIVA+Provadia+Bulgaria">
-НАМЕРИ НИ НА КАРТАТА ↗
-</a>
-<a class="btn btn-outline" href="tel:0895755526">
-ОБАДИ СЕ
-</a>
+   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Fast+Food+RIVA+Provadia+Bulgaria">НАМЕРИ НИ НА КАРТАТА ↗</a>
+   <a class="btn btn-outline" href="tel:0895755526">ОБАДИ СЕ</a>
   </div>
  </div>
 </section>
